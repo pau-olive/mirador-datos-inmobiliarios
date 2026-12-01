@@ -1,0 +1,9 @@
+# Núcleo
+httpx>=0.27            # cliente HTTP educado (robots.txt, Retry-After, ritmo)
+selectolax>=0.3.21     # parseo de HTML rápido
+
+# Opcional: solo para `python -m mirador.rewrite` (reescritura de fichas con Claude)
+anthropic>=0.40
+
+# Desarrollo
+pytest>=8.0
